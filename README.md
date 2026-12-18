@@ -23,7 +23,12 @@ slices/                  --quarto render (no R!)--> _site/  (GitHub Pages)
 - **Data releases** are two-phase: `etl/fetch_fresh.R` (fetch + validate +
   compute effect sizes via the legacy metalabr pipeline, archive raw sheets)
   → `etl/upload_redivis.R <staging_dir> "notes" [--release]`. Release names
-  ("2023.1", "2026.1") map to Redivis version tags in `etl/versions.json`.
+  ("2023.1", "2026.1", "2026.2") map to Redivis version tags in `etl/versions.json`.
+- **Metadata-only releases** (citation or other registry fixes, no sheet
+  refetch): edit `metadata/datasets.yaml` (the dataset registry, which
+  metalabr also reads from this branch), then
+  `Rscript etl/patch_registry.R etl/staging/<prev> etl/staging/<new>`,
+  upload as above, and point `etl/write_site_data.R` at the new staging dir.
 - 7 datasets' upstream sheets were deleted at some point after 2023
   (HTTP 410): their rows are carried forward verbatim from the 2023 snapshot,
   marked by `datasets.sheet_status = "unavailable_upstream"`.

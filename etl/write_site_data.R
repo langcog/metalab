@@ -15,7 +15,7 @@ suppressMessages({
   library(jsonlite)
 })
 
-stage_dir <- file.path("etl", "staging", "v2026")
+stage_dir <- file.path("etl", "staging", "v2026.2")
 es <- read_parquet(file.path(stage_dir, "effect_sizes.parquet"))
 datasets <- read_parquet(file.path(stage_dir, "datasets.parquet"))
 

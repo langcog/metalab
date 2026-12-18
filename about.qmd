@@ -105,7 +105,7 @@ credit. Any dataset released under different terms will say so on its page.
 
 To give credit, please cite:
 
-1. **the MetaLab release you used** (e.g., "MetaLab data release 2026.1"),
+1. **the MetaLab release you used** (e.g., "MetaLab data release 2026.2"),
    with a link to the [Redivis dataset](https://stanford.redivis.com/datasets/81tq-8dp5ge6b9);
 2. **the original meta-analysis** for each dataset you use (the citation
    appears on each dataset's page and in the `full_citation` column of the
@@ -177,6 +177,10 @@ site is tied to a citable data version.
   been stable since 2023. (Seven datasets whose coding spreadsheets are no
   longer hosted are included at their 2023 state; the `datasets` table
   records data provenance for every dataset.)
+- **2026.2** (Redivis v1.2) — metadata-only correction (December 2026):
+  fixes the citations for the sound symbolism dataset (Fort et al., 2018)
+  and the symbolic play dataset (Quinn, Donnelly, & Kidd, 2018). Effect
+  sizes are identical to 2026.1.
 
 #### Deliberate changes from the legacy applications
 
