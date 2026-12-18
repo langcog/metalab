@@ -47,3 +47,12 @@ quarto render                    # -> _site/
 Note: pages hang in *hidden* browser tabs by design of the Observable
 runtime (requestAnimationFrame never fires); a shim in `_quarto.yml` falls
 back to a timer scheduler when a page loads hidden.
+
+## License
+
+Code in this repository (site, ETL scripts, OJS components) is released under
+the MIT license; see `LICENSE`. Unless otherwise stated, MetaLab data
+(including `slices/`, `resources/csv/`, and the Redivis releases) are licensed
+under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/); see the
+site's [License and citation](https://langcog.github.io/metalab/about.html#license-and-citation)
+section for how to cite.

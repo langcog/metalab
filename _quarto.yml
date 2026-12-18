@@ -39,7 +39,8 @@ website:
     center: |
       [![Creative Commons Attribution 4.0 license](https://i.creativecommons.org/l/by/4.0/88x31.png)](http://creativecommons.org/licenses/by/4.0/)<br>
       Unless otherwise noted, MetaLab and its datasets are licensed under a
-      [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).<br>
+      [Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
+      See [License and citation](about.html#license-and-citation) for details.<br>
       Data hosted on [Redivis](https://stanford.redivis.com/datasets/81tq-8dp5ge6b9) ·
       [GitHub](https://github.com/langcog/metalab)
 

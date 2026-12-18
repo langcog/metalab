@@ -95,10 +95,29 @@ New datasets and updates to existing datasets are welcome! The
 [validator](validator.qmd) checks a candidate dataset against the MetaLab
 field specification. Contact the team (see the Team tab) to get started.
 
-### License
+### License and citation
 
 Unless otherwise noted, MetaLab and its datasets are licensed under a
-[Creative Commons Attribution 4.0 International License](http://creativecommons.org/licenses/by/4.0/).
+[Creative Commons Attribution 4.0 International License](https://creativecommons.org/licenses/by/4.0/)
+(CC BY 4.0). You may share and adapt the data, including figures and other
+derivative works generated on this site, for any purpose, provided you give
+credit. Any dataset released under different terms will say so on its page.
+
+To give credit, please cite:
+
+1. **the MetaLab release you used** (e.g., "MetaLab data release 2026.1"),
+   with a link to the [Redivis dataset](https://stanford.redivis.com/datasets/81tq-8dp5ge6b9);
+2. **the original meta-analysis** for each dataset you use (the citation
+   appears on each dataset's page and in the `full_citation` column of the
+   registry), and, where your analysis rests on particular studies, the
+   original papers; and
+3. **the MetaLab platform papers** listed under [Publications](publications.qmd),
+   e.g., Bergmann et al. (2018), *Child Development*.
+
+The site and analysis code in the
+[GitHub repository](https://github.com/langcog/metalab) and the
+[metalabr](https://github.com/langcog/metalabr) package are released under
+the MIT license.
 
 ## Team
 
